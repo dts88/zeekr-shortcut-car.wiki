@@ -10,6 +10,7 @@
 - [Dashcam recording](Dashcam-recording)
 - [Sentry recording](Sentry-recording)
 - [Lock footage](Lock-footage)
+- [Send to phone](Send-to-phone)
 - [Timestamp and plate number](Timestamp-and-plate-number)
 - [Driving info bar](Driving-info-bar)
 - [Smart buttons](Smart-buttons)

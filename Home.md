@@ -12,6 +12,7 @@ An app for the ZEEKR 7X head unit that puts the car's own surround cameras to wo
 - [Dashcam recording](Dashcam-recording)
 - [Sentry recording](Sentry-recording)
 - [Lock footage](Lock-footage)
+- [Send to phone](Send-to-phone)
 - [Timestamp and plate number](Timestamp-and-plate-number)
 - [Driving info bar](Driving-info-bar)
 - [Smart buttons](Smart-buttons)
