@@ -31,7 +31,9 @@ The left column lists: Recording, Storage, Super mirror, Blind spot view, Button
 
 ## If something goes wrong
 
-Restart the app. If it keeps happening, export a report from **Settings → General → Diagnostics** and attach it to an [issue](https://github.com/dts88/zeekr-shortcut-car/issues). The report includes your settings, smart button IDs and network addresses.
+Restart the app. If it keeps happening, open an [issue](https://github.com/dts88/zeekr-shortcut-car/issues) and describe what happened.
+
+A diagnostics report helps the most: go to **Settings → General → Diagnostics** and tap **Save** (to the USB drive) or **Send to phone**. The report includes your settings, smart button IDs and network addresses, so please don't post it in public. Send it to dts88 by private message in the owners' group chat.
 
 ## Next
 

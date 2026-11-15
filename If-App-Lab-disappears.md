@@ -16,6 +16,8 @@ Zeekr Shortcut itself may need to be installed again.
 
 ## Help us find the cause
 
-If the app stutters or camera images are unavailable, export a report from **Settings → General → Diagnostics** before restarting the head unit, and attach it to an [issue](https://github.com/dts88/zeekr-shortcut-car/issues).
+If the app stutters or camera images are unavailable, before restarting the head unit, go to **Settings → General → Diagnostics** and tap **Save** (to the USB drive) or **Send to phone**.
 
-If App Lab is already gone, tell us in the issue which version you were using, whether you had **Record on launch** on or only used the preview (Super mirror), and which settings you remember.
+The report includes details of your setup and settings, so please don't post it in public. Send it to dts88 by private message in the owners' group chat.
+
+If App Lab is already gone, tell us in an [issue](https://github.com/dts88/zeekr-shortcut-car/issues) which version you were using, whether you had **Record on launch** on or only used the preview (Super mirror), and which settings you remember.

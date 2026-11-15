@@ -12,7 +12,7 @@ Changes apply from the next recording.
 
 A dash cam's main job is a clear picture. At 10 fps motion looks choppy, but each frame stays sharp.
 
-For anything else, [open an issue](https://github.com/dts88/zeekr-shortcut-car/issues) and attach a report from **Settings → General → Diagnostics**.
+For anything else, [open an issue](https://github.com/dts88/zeekr-shortcut-car/issues) and describe what happened. Please don't post a diagnostics report there: it includes your settings, smart button IDs and network addresses. Send it to dts88 by private message in the owners' group chat.
 
 ## Limitations
 
