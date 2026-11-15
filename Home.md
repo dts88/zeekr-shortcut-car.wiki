@@ -7,6 +7,13 @@ An app for the ZEEKR 7X head unit that puts the car's own surround cameras to wo
 **English**
 
 - [Install and update](Install-and-update)
+- [Getting started](Getting-started)
+- [Dashcam recording](Dashcam-recording)
+- [Sentry recording](Sentry-recording)
+- [Lock footage](Lock-footage)
+- [Timestamp and plate number](Timestamp-and-plate-number)
+- [Driving info bar](Driving-info-bar)
+- [Smart buttons](Smart-buttons)
 - [Features](Features)
 - [Tips and limitations](Tips-and-limitations)
 - [Build from source](Build-from-source)
