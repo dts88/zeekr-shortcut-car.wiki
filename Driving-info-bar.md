@@ -2,6 +2,10 @@
 
 Adds a strip of vehicle signals to your videos: turn signals, steering, gear and drive mode, brake and throttle, speed, lamps, doors and seat belts, and more. When you watch a clip later, you can see what the car was doing at that moment.
 
+![The Driving info bar, split into two rows to fit the page](images/info-bar.png)
+
+*In the video it is one strip. From left to right, the items follow the table below. This example: turning left, steering at 12°, D in Comfort mode, 62 km/h, throttle at 35%, daytime running lights and low beam on. Position shows a sample location in Singapore.*
+
 ## Where it shows
 
 - Below the surround view picture, across the full width of the video.
