@@ -5,6 +5,7 @@
 **English**
 
 - [Install and update](Install-and-update)
+- [If App Lab disappears](If-App-Lab-disappears)
 - [Getting started](Getting-started)
 - [Dashcam recording](Dashcam-recording)
 - [Sentry recording](Sentry-recording)
