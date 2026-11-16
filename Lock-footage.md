@@ -13,7 +13,7 @@ Keeps videos and photos from being deleted. Lock them by hand, or let the app lo
 | How | What gets locked |
 |---|---|
 | In **Videos** or **Photos**, tap **Lock** | The videos or photos you chose. Tap **Unlock** to undo. |
-| Floating button or [smart button](Smart-buttons) set to **Lock the current recording** | The clips covering 10 seconds before and after. |
+| [Floating button](Floating-button) or [smart button](Smart-buttons) set to **Lock the current recording** | The clips covering 10 seconds before and after. |
 | **Auto lock: Flash to pass** | When you flash the high beam: the clips covering 10 seconds before and after. |
 | **Auto lock: Hazard lights** | From 1 minute before the hazard lights come on until they go off. The car turns on its hazard lights by itself in emergency braking, so this also catches emergency braking. |
 

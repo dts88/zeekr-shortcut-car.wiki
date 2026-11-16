@@ -18,6 +18,19 @@ Pair Bluetooth smart buttons with the head unit, and give each one an action for
 
 You can pair up to 10.
 
+## If pairing doesn't work
+
+After you tap **Pair smart button**, you have 30 seconds to press and hold the button.
+
+| Message | What to do |
+|---|---|
+| No smart button found. Try again | Tap **Pair smart button** again, then hold the button until its backlight flashes. |
+| Can't connect to the smart button. Try again | Tap **Pair smart button** and hold the button again. |
+| This smart button is already paired | It is already in the list. |
+| Up to 10 smart buttons can be paired | Delete one you no longer use, then pair again. |
+| Turn on Bluetooth first | Turn on the head unit's Bluetooth. |
+| Without the Nearby devices permission, smart buttons can't be paired | Tap **Pair smart button** again and allow the permission. |
+
 ## Set up each button
 
 Tap a paired button in the list:
@@ -45,7 +58,7 @@ To remove a button, tap **Delete**. It then does nothing until you pair it again
 | **Scenes** | Theater mode (driver) · Theater mode (passenger) · Camping mode · Sentry Mode |
 
 - **Drive mode up / down** step through Comfort, Standard and Sport.
-- **Shift up / Shift down** only change the simulated drive sound, not the car's gear.
+- **Shift up / Shift down** only change the [simulated drive sound](Simulated-drive-sound), not the car's gear.
 - **Seat restore**, **Fold / unfold side mirrors** and **Charging port cover** work only when the car is stationary.
 - One-touch Sport, volume, and the seat and steering wheel actions don't run in Super Power Saving mode.
 - **Fragrance** needs the fragrance unit installed.
@@ -53,4 +66,12 @@ To remove a button, tap **Delete**. It then does nothing until you pair it again
 
 ## Good to know
 
-When **Smart buttons** is off, the app doesn't scan for Bluetooth devices, and the buttons do nothing.
+- Pressing and holding a button doesn't run an action. It is for pairing, and it updates the battery level in the list.
+- After the head unit wakes up, the buttons respond after about 10 seconds.
+- When **Smart buttons** is off, the app doesn't scan for Bluetooth devices, and the buttons do nothing.
+
+## See also
+
+- [Floating button](Floating-button)
+- [Simulated drive sound](Simulated-drive-sound)
+- [Courtesy message](Courtesy-message)
