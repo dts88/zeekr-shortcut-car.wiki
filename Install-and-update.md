@@ -26,6 +26,8 @@ Try these in order:
 3. Restart the head unit.
 4. Leave it. After a few days the head unit closes the installer by itself.
 
+This is a bug in the head unit's system, so none of these is sure to work, or to work right away.
+
 ## First install
 
 The App Lab browser can't search the web, so the way in is through YouTube:
