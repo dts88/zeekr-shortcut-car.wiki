@@ -2,6 +2,10 @@
 
 Gets a video, photo or diagnostics report from the head unit onto your phone in seconds, ready to keep or share. No need to take out the USB drive and copy files.
 
+![The Send to phone dialog](images/send-to-phone.png)
+
+*Sending a video. The address and file name are examples.*
+
 ## What you need
 
 - Your phone's hotspot on, with the head unit connected to it. The phone and the head unit must be on the same network.
