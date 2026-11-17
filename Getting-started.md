@@ -13,7 +13,7 @@ After you [install](Install-and-update) Zeekr Shortcut, open it. The first time,
 | **Driver's seat** | Left or Right. The action buttons go on the driver's side. | Settings → General → Action button side |
 | **USB drive** | Shows whether a USB drive is found. You can insert one later. | Settings → Storage |
 | **Recording** | Record on launch, Keep recording when the screen goes off, Record sound, Cameras, Recording quality | Settings → Recording |
-| **Common features** | Super mirror, Blind spot view, [Floating button](Floating-button) | Settings → Super mirror, Blind spot view, Buttons |
+| **Common features** | [Super mirror](Super-mirror), [Blind spot view](Blind-spot-view), [Floating button](Floating-button) | Settings → Super mirror, Blind spot view, Buttons |
 | **Done** | A summary of your choices. Tap **Go to main screen**. | — |
 
 **Skip setup** (top right) skips the rest; everything can be changed in Settings later. To go through it again: **Settings → General → Initial setup**.
@@ -21,7 +21,7 @@ After you [install](Install-and-update) Zeekr Shortcut, open it. The first time,
 ## The main screen
 
 - The camera picture takes most of the screen.
-- The action panel is on the driver's side. From the top: **Start recording**, **Take photo**, **Videos**, **Photos**, four **Switches** (Super mirror, Blind spot view, [Simulated drive sound](Simulated-drive-sound), Fisheye correction), **Settings**, and **Hide to background**.
+- The action panel is on the driver's side. From the top: **Start recording**, **Take photo**, **Videos**, **Photos** ([Videos and photos](Videos-and-photos)), four **Switches** ([Super mirror](Super-mirror), [Blind spot view](Blind-spot-view), [Simulated drive sound](Simulated-drive-sound), [Fisheye correction](Fisheye-correction)), **Settings**, and **Hide to background**.
 - **Hide to background** moves the app out of the way. It keeps running.
 - The menu button at the top left opens: Main screen, Videos, Photos, Settings, About & credits, and **Quit app**.
 

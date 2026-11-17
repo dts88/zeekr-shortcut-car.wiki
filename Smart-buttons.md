@@ -72,6 +72,7 @@ To remove a button, tap **Delete**. It then does nothing until you pair it again
 
 ## See also
 
+- [Super mirror](Super-mirror)
 - [Floating button](Floating-button)
 - [Simulated drive sound](Simulated-drive-sound)
 - [Courtesy message](Courtesy-message)

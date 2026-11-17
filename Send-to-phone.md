@@ -43,5 +43,6 @@ Gets a video, photo or diagnostics report from the head unit onto your phone in 
 
 ## See also
 
+- [Videos and photos](Videos-and-photos)
 - [Dashcam recording](Dashcam-recording)
 - [Lock footage](Lock-footage)

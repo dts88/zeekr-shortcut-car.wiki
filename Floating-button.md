@@ -41,8 +41,8 @@ Both actions open the app by default, so a brush of the finger never stops a rec
 
 - **Open the app** (brings this app's main screen to the front)
 - **Start / stop recording**
-- **Take a photo**
-- **Super mirror on / off**
+- **Take a photo**: see [Videos and photos](Videos-and-photos).
+- **Super mirror on / off**: see [Super mirror](Super-mirror).
 - **Lock the current recording**: see [Lock footage](Lock-footage).
 - **Simulated drive sound on / off**: see [Simulated drive sound](Simulated-drive-sound).
 - **Play the courtesy message on the exterior speaker**: see [Courtesy message](Courtesy-message).
