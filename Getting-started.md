@@ -1,6 +1,6 @@
 # Getting started
 
-After you [install](Install-and-update) Zeekr Shortcut, open it. The first time, a short initial setup runs.
+After you [install](First-install) Zeekr Shortcut, open it. The first time, a short initial setup runs.
 
 ![Initial setup: Driver's seat](images/setup-drivers-seat.png)
 

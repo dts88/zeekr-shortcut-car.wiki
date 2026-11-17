@@ -11,8 +11,8 @@ Zeekr Shortcut itself may need to be installed again.
 ## Get it back
 
 1. **Reinstall App Lab the same way you installed it the first time.**
-2. In the head unit's permission settings, allow App Lab's permissions again. See [Allow App Lab's permissions](Install-and-update#allow-app-labs-permissions).
-3. If Zeekr Shortcut is missing, install it again: [Install and update](Install-and-update). Use the latest version.
+2. In the head unit's permission settings, allow App Lab's permissions again. See [Allow App Lab's permissions](First-install#allow-app-labs-permissions).
+3. If Zeekr Shortcut is missing, install it again: [First install](First-install). Use the latest version.
 4. If you exported your settings, go to **Settings → General → Settings backup** and tap **Import**. Only files exported by the same major version (for example 4.x) can be imported.
 
 ## Help us find the cause
