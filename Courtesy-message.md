@@ -1,6 +1,6 @@
 # Courtesy message
 
-Plays a short recorded voice message on the car's exterior speaker, for example to let a pedestrian or another driver go first.
+Plays a short recorded message in English on the car's exterior speaker: *"You are welcome to go first. Be careful."* Use it to let a pedestrian or another driver go first.
 
 ## How to play it
 
