@@ -48,6 +48,8 @@ To watch them in the car, tap **Videos** or **Photos** on the main screen.
 ## Good to know
 
 - If the factory 360 view or another app takes a camera, that camera pauses and starts recording again when it is free. The other cameras keep recording.
+- The car's **Child view** (its rear cabin view) and Zeekr Shortcut can't use the cameras at the same time, and the app on screen comes first. While Zeekr Shortcut is on screen, Child view can't open. When Zeekr Shortcut is in the background, Child view opens and recording pauses; it starts again when you close Child view.
+- To watch the rear cabin without interrupting the recording, use [Super mirror](Features#super-mirror) set to **Rear + rear cabin** (Settings → Super mirror). It stays inside the app, so recording carries on.
 - If you see "USB drive writes too slowly", use a faster drive. See [Tips and limitations](Tips-and-limitations).
 
 ## See also
