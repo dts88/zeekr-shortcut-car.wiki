@@ -28,6 +28,14 @@ Try these in order:
 
 This is a bug in the head unit's system, so none of these is sure to work, or to work right away.
 
+## Allow App Lab's permissions
+
+Do this each time App Lab is installed: the first time, and again if you had to reinstall it.
+
+In the head unit's own permission settings (not App Lab's app page), find App Lab and allow all its permissions, including storage, camera, microphone, location and Bluetooth. Zeekr Shortcut runs inside App Lab, so it only gets the permissions App Lab has.
+
+If you skip this, Zeekr Shortcut shows "Camera and storage permissions are required" and can't ask for them.
+
 ## First install
 
 The App Lab browser can't search the web, so the way in is through YouTube:
