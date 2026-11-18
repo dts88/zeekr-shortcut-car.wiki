@@ -4,6 +4,8 @@ An app for the ZEEKR 7X head unit that puts the car's own surround cameras to wo
 
 **[Download the latest release](https://github.com/dts88/zeekr-shortcut-car/releases/latest)** · [Discussions](https://github.com/dts88/zeekr-shortcut-car/discussions)
 
+**Video guide:** [Zeekr 7X Shortcut Dashcam App Installation & Usage Guide](https://youtu.be/m2o2HcqdsOY) by brotatochip, a detailed walkthrough of sideloading and an introduction to the app. Many thanks to brotatochip.
+
 **English**
 
 - [First install](First-install)
