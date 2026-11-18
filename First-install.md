@@ -4,6 +4,8 @@ Zeekr Shortcut isn't in the head unit's app store. The first time, you install i
 
 Prefer to watch? brotatochip's [video guide](https://youtu.be/m2o2HcqdsOY) shows the whole first install step by step, starting at [5:36](https://youtu.be/m2o2HcqdsOY?t=336). Many thanks to brotatochip.
 
+> **Important:** when an install finishes, always tap **Back** at the top left, never **Open**. This goes for every app you install through App Lab, not only Zeekr Shortcut. One tap on Open is enough to make later installs fail. See [Every time: tap Back, not Open](#every-time-tap-back-not-open).
+
 Do it while parked.
 
 ## Allow App Lab's permissions
@@ -29,7 +31,7 @@ The App Lab browser can't search the web, so the way in is through YouTube:
 
 ![Once installed, tap Back at the top left, not Open](images/install-tap-back.png)
 
-When an install finishes, the head unit's installer shows **Open** in the middle and **Back** at the top left. This goes for every install and update.
+When an install finishes, the head unit's installer shows **Open** in the middle and **Back** at the top left. This goes for every app you install this way, not only Zeekr Shortcut, and for every update.
 
 - Tap **Back**.
 - Don't tap **Open**. The installer has a bug: after Open you can't get back, and the next install or update fails.
@@ -38,7 +40,12 @@ Then wait about 20 seconds and open Zeekr Shortcut from its icon.
 
 ## If the installer is already stuck
 
-**What it looks like:** you open the APK to install it, but the installer shows the app as unknown, or shows the app you installed last with only **Open**. You can't get to the install screen for the new version.
+**Why:** after an earlier install, of any app, **Open** was tapped.
+
+**What it looks like:** you open the APK to install it, and then:
+
+- the installer shows **Installation failed**, and **Retry** doesn't help; or
+- it shows the app as unknown, or shows the app you installed last with only **Open**, and you can't get to the install screen for the new version.
 
 Try these in order:
 
