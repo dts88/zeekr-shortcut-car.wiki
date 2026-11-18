@@ -1,66 +1,36 @@
 # Features
 
-App Lab gives a third-party app the four surround cameras as **one pre-stitched stream**: four
-square views packed into a single frame, which previews as a distorted vertical strip. This app
-splits it back into a 2×2 grid and builds on that. Chinese, English and Malay interface.
+Zeekr Shortcut puts the ZEEKR 7X's own surround cameras to work: it records them as a dash cam and shows them where they help while driving. The interface is in English, 中文 and Bahasa Melayu.
 
-### Dash cam
+## Recording
 
-- Records the surround view as a 2×2 grid, plus the front and rear cabin cameras if you turn them on.
-- *Record sound* (on by default): surround view recordings include the sound inside and outside the
-  car, heard in playback.
-- Three recording presets — save space (10 fps), balanced (20 fps), sharpest — each showing how
-  many GB an hour it needs and how long your USB drive will last. Frame rate, bitrate, segment
-  length and codec can also be tuned per camera.
-- 1–10 minute segments. With a video storage cap set, the oldest unlocked clips are cleaned up when
-  over the cap or low on space; with no cap, nothing is deleted and recording stops when space runs
-  low.
-- *Lock footage*: locked videos and photos are safe from loop recording. The floating button can lock
-  the current recording, and recordings can also lock automatically when you flash your high beams or
-  the hazard lights come on.
-- Photos use each camera's largest size.
-- Records to a **USB drive only**. Writing to the head unit's built-in flash sits behind developer
-  options, because that storage cannot be replaced once worn out.
-- *Driving info bar* (experimental, off by default): turn signals, steering, gear, pedals, speed,
-  lamps and more, recorded in a strip under the video. You choose which items it shows.
+- [Dashcam recording](Dashcam-recording): records the surround view, and the rear cabin if you choose, to a USB drive.
+- [Sentry recording](Sentry-recording): keeps recording after you leave the car, with the car's Sentry Mode on.
+- [Lock footage](Lock-footage): keeps important clips from being deleted, by hand or automatically.
+- [Timestamp and plate number](Timestamp-and-plate-number): stamps the time, and your plate number if you choose, on recordings.
+- [Driving info bar](Driving-info-bar): records speed, gear, turn signals and more in a strip under the video.
 
-On the main screen, tap any view to fill the preview with it and tap again to go back. The
-**Straighten** button removes the fisheye bend, on the main screen and in playback. A floating
-button shows whether recording is running and opens the app from anywhere.
+## Watching and sharing
 
-### Super mirror
+- [Videos and photos](Videos-and-photos): take photos, and play back videos and photos with every camera in sync.
+- [Send to phone](Send-to-phone): scan a QR code to save a video or photo on your phone.
+- [Fisheye correction](Fisheye-correction): straightens the surround view on the main screen and in playback.
 
-An electronic rear-view mirror: a floating, dockable window showing any one camera enlarged. Pinch
-to zoom; swipe left or right to change camera; swipe up or down in the middle third to raise or
-lower the framing. Or set *Switch views by* to *Tap* and tap the top, bottom, left or right of the
-window to switch camera. *Views* can limit switching to front and rear, or to the rear view and the
-rear cabin. Push it half off-screen to hide it at the edge, and tap to bring it back. The
-rear camera is mirrored, like a real mirror. Fisheye correction with an adjustable field of view is
-optional.
+## While driving
 
-### Blind spot view
+- [Super mirror](Super-mirror): a floating electronic rear-view mirror.
+- [Blind spot view](Blind-spot-view): the side camera on the center screen or the HUD while the turn signal is on.
 
-With the turn signal on, the side camera is shown on that side, on the center screen, the HUD or
-both. Off by default. It is an aid only; please drive safely.
+## Buttons and sound
 
-### Playback
+- [Smart buttons](Smart-buttons): ZEEKR's own smart buttons run actions with a press.
+- [Floating button](Floating-button): shows the recording status over other apps, and runs actions with a tap.
+- [Simulated drive sound](Simulated-drive-sound): an engine sound in Sport mode.
+- [Courtesy message](Courtesy-message): plays a short message on the car's exterior speaker.
 
-Video playback shows every camera together, in sync; tap one to enlarge it, tap again to go back.
-Photo playback uses the same layout.
+## Setup and help
 
-### Send to your phone
-
-While viewing a photo or a video segment, tap **Send to phone**: the app shows a QR code, your
-phone's browser opens that file, and you save it. Nothing to install on the phone.
-
-The file is served over your local network only while the dialog is open, from a random one-off
-address, and only that one file. Both devices need to be on the same network.
-
-### Experimental
-
-- *Smart buttons*: connect Bluetooth buttons named `ZEEKR_button`. Single and double press each run
-  an action: anything the floating button can do, or switch the drive mode. Settings show each
-  button's battery level.
-- *Simulated drive sound*: an engine sound in Sport mode that follows throttle and speed, as an
-  American V8 or a supersonic jet. It can also play in Standard mode. It is sometimes silent; so far
-  it seems to play only while the radio or CarPlay is playing.
+- [First install](First-install) · [Updates](Updates) · [Getting started](Getting-started)
+- [If App Lab disappears](If-App-Lab-disappears)
+- [Settings backup and diagnostics](Settings-backup-and-diagnostics)
+- [Tips and limitations](Tips-and-limitations) · [FAQ](FAQ)

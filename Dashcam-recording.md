@@ -40,6 +40,13 @@ The small text on the record button says what happens when the screen goes off. 
 
 To keep a clip from being deleted, see [Lock footage](Lock-footage).
 
+**Settings → General → Display**
+
+| Option | What it does | Default |
+|---|---|---|
+| **Recording status readout** | Shows the elapsed time and current clip number in a corner while recording. | Off |
+| **Less motion while recording** | Turns off transitions and other decorative animation while recording, leaving more of the head unit's graphics power for recording. The record button and its progress ring still animate. | Off |
+
 ## Where the files are
 
 On the USB drive: videos in `DCIM/EVCam_Video`, photos in `DCIM/EVCam_Photo`.

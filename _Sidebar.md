@@ -25,10 +25,12 @@
 - [Settings backup and diagnostics](Settings-backup-and-diagnostics)
 - [Features](Features)
 - [Tips and limitations](Tips-and-limitations)
+- [FAQ](FAQ)
 - [Build from source](Build-from-source)
 
 **中文**
 
 - [功能介绍](功能介绍)
 - [已知限制](已知限制)
+- [常见问题](常见问题)
 - [从源码构建](从源码构建)
