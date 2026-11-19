@@ -18,7 +18,7 @@ If you skip this, Zeekr Shortcut shows "Camera and storage permissions are requi
 
 ## Install
 
-The App Lab browser can't search the web, so the way in is through YouTube:
+The App Lab browser can't search the web, so the way in is through YouTube. This route comes from Calvin Bui's [New Zeekr 7X Sideloading Method](https://calvin.me/zeekr-7x-sideloading-apps-new-method/). Thanks, Calvin.
 
 1. Install **YouTube** from the head unit's app store. It isn't in App Lab.
 2. In YouTube, open a video with a link in its description or comments, and tap the link. Some links don't open; try another.
