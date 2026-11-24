@@ -1,5 +1,7 @@
 # First install
 
+> **App Lab 1.0.0.26 blocks sideloading.** Reportedly, the latest App Lab, 1.0.0.26, blocks installing any third-party app, so the method on this page no longer works on it. You can check your App Lab version in the head unit's app store. On 1.0.0.25 or earlier it still works: turn off automatic app updates in the app store first. We're still looking for a sideload method that is simple and low-key.
+
 Zeekr Shortcut isn't in the head unit's app store. The first time, you install it through App Lab ("sideloading"). After that, the app updates itself: see [Updates](Updates).
 
 Prefer to watch? brotatochip's [video guide](https://youtu.be/m2o2HcqdsOY) shows the whole first install step by step, starting at [5:36](https://youtu.be/m2o2HcqdsOY?t=336). Many thanks to brotatochip.
